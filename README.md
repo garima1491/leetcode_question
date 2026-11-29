@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/garima1491/leetcode_question/tree/master/0001-two-sum) |
+| [0066-plus-one](https://github.com/garima1491/leetcode_question/tree/master/0066-plus-one) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/garima1491/leetcode_question/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/garima1491/leetcode_question/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/garima1491/leetcode_question/tree/master/1672-richest-customer-wealth) |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/garima1491/leetcode_question/tree/master/0007-reverse-integer) |
+| [0066-plus-one](https://github.com/garima1491/leetcode_question/tree/master/0066-plus-one) |
 | [0412-fizz-buzz](https://github.com/garima1491/leetcode_question/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/garima1491/leetcode_question/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/garima1491/leetcode_question/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
