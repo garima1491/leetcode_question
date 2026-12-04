@@ -1,18 +1,13 @@
 import java.util.StringJoiner;
 class Solution {
     public String reverseWords(String s) {
-        s = s.trim();
-        String strarr[] = s.split("[ ]");
-        StringJoiner sj = new StringJoiner(" ");
-        for(int i = strarr.length - 1; i >= 0 ; i--){
-            if(!strarr[i].isEmpty()){
-                sj.add(strarr[i]);
-            }
-
+        String[]words = s.trim().split("\\s+");
+        StringBuilder ans = new StringBuilder();
+        for(int i=words.length-1; i>=0; i--){
+            ans.append(words[i]);
+            if(i!=0)
+            ans.append(" ");
         }
-        return sj.toString();
-
-
-        
+        return ans.toString();   
     }
 }
