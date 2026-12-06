@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/garima1491/leetcode_question/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/garima1491/leetcode_question/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/garima1491/leetcode_question/tree/master/0066-plus-one) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/garima1491/leetcode_question/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/garima1491/leetcode_question/tree/master/1512-number-of-good-pairs) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/garima1491/leetcode_question/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/garima1491/leetcode_question/tree/master/0151-reverse-words-in-a-string) |
 ## Number Theory
 |  |
