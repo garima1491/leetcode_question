@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/garima1491/leetcode_question/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/garima1491/leetcode_question/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/garima1491/leetcode_question/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0066-plus-one](https://github.com/garima1491/leetcode_question/tree/master/0066-plus-one) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/garima1491/leetcode_question/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/garima1491/leetcode_question/tree/master/0014-longest-common-prefix) |
 | [0151-reverse-words-in-a-string](https://github.com/garima1491/leetcode_question/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/garima1491/leetcode_question/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/garima1491/leetcode_question/tree/master/0387-first-unique-character-in-a-string) |
@@ -77,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/garima1491/leetcode_question/tree/master/0387-first-unique-character-in-a-string) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/garima1491/leetcode_question/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
